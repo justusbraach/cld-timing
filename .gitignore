@@ -1,0 +1,12 @@
+build/
+install/
+*.root
+*.so
+*.pcm
+__pycache__/
+*.pyc
+.DS_Store
+*.stdhep
+*.hepmc
+CLDConfig/
+source-files/
